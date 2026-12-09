@@ -1,0 +1,389 @@
+/* =========================================================
+   PROMĚNNÉ VZHLEDU – tady si později snadno změníš barvy i písmo
+   ========================================================= */
+:root {
+  --bg-main: /*#FAF7F2*/#EFE8DC;        /* Teplá krémová (hlavní pozadí) */
+  --bg-alt: /*#F0EAE1*/#C4B290;         /* Jemný pískový tón (střídání sekcí) */
+  --bg-card: #9EC4DF;        /* Světle modrá pro pozadí */
+  --text-main: #26221E;      /* Tmavě uhlová pro čitelný text */
+  --text-muted: #5C534A;     /* Tlumená hnědošedá pro popisky */
+  --accent: #A64B2A;         /* Terakotová / cihlová hlavní barva */
+  --accent-dark: #84381D;    /* Tmavší odstín při najetí myší */
+  --border: /*#DED5C8*/#A64B2A;         /* Jemná linka ohraničení */
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --radius: 8px;
+  --max-width: 1300px;
+}
+
+/* ZÁKLADNÍ RESET A MOBILNÍ OŠETŘENÍ */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-main);
+  background-color: var(--bg-main);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+}
+
+a {
+  color: var(--accent);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HLAVIČKA A NAVIGACE */
+.site-header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+.brand-logo {
+  height: 55px;
+  width: auto;
+  max-width: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: bold;
+}
+
+.brand-sub {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
+}
+
+.main-nav .nav-cta {
+  background-color: var(--accent);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+}
+
+.main-nav .nav-cta:hover {
+  background-color: var(--accent-dark);
+  color: #fff;
+}
+
+/* ÚVODNÍ SEKCE (HERO) */
+.hero {
+  padding: 28px 0 48px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin: 0 0 8px 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.lead {
+  font-size: 1.08rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-dark);
+}
+
+.btn-secondary {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  background-color: transparent;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-alt);
+}
+
+.hero-media img {
+  border: 2px solid var(--bg-alt);
+  background-color: var(--bg-card);
+  /*padding: 6px;*/
+}
+
+.caption {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+/* OBECNÉ SEKCE A KARTY */
+.section {
+  padding: 56px 0;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+}
+
+.section-intro {
+  color: var(--text-muted);
+  max-width: 680px;
+  margin-bottom: 32px;
+}
+
+.cards-grid,
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.card,
+.business-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+/* GALERIE Z DÍLNY */
+.gallery-item {
+  margin: 0;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.gallery-item img {
+  border-radius: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.gallery-item figcaption {
+  padding: 16px;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.gallery-item figcaption strong {
+  display: block;
+  color: var(--text-main);
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+/* O MNĚ */
+.about-box {
+  max-width: 760px;
+}
+
+/* KONTAKT */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.small-note {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+/* PATIČKA */
+.site-footer {
+  background-color: var(--text-main);
+  color: #E8E1D7;
+  padding: 28px 0;
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+/* =========================================================
+   ROZŠÍŘENÍ PRO TABLET A POČÍTAČ (Mobile-first)
+   ========================================================= */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero {
+    padding: 40px 0 72px 0;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 44px;
+  }
+
+  .cards-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: start;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+   #uvod {
+  scroll-margin-top: 135px;
+}
+
+   #sluzby {
+  scroll-margin-top: 100px;
+}
+
+   #dilna {
+  scroll-margin-top: 100px;
+}
+
+   #o-mne {
+  scroll-margin-top: 100px;
+}
+
+
+}
