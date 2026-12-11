@@ -1,10 +1,10 @@
 /* =========================================================
-   PROMĚNNÉ VZHLEDU – tady si později snadno změníš barvy i písmo
+   PROMĚNNÉ VZHLEDU 
    ========================================================= */
 :root {
   --bg-main: /*#FAF7F2*/#EFE8DC;        /* Teplá krémová (hlavní pozadí) */
   --bg-alt: /*#F0EAE1*/#C4B290;         /* Jemný pískový tón (střídání sekcí) */
-  --bg-card: #9EC4DF;        /* Světle modrá pro pozadí */
+  --bg-card: /*#9EC4DF*/#89BBE0;        /* Světle modrá pro pozadí */
   --text-main: #26221E;      /* Tmavě uhlová pro čitelný text */
   --text-muted: #5C534A;     /* Tlumená hnědošedá pro popisky */
   --accent: #A64B2A;         /* Terakotová / cihlová hlavní barva */
@@ -80,7 +80,7 @@ a {
 }
 
 .brand-logo {
-  height: 55px;
+  height: 60px;
   width: auto;
   max-width: 110px;
   object-fit: cover;
@@ -96,13 +96,13 @@ a {
 .brand-name {
   display: block;
   font-family: var(--font-serif);
-  font-size: 1.65rem;
+  font-size: 2rem;
   font-weight: bold;
 }
 
 .brand-sub {
   display: block;
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: var(--text-muted);
 }
 
@@ -225,6 +225,19 @@ h2 {
   margin-top: 8px;
 }
 
+/* PFKO NAD H1 */
+.hero-pf {
+  margin: 0 0 18px 0;
+  max-width: 500px;
+}
+
+.hero-pf img {
+  width: 100%;
+  height: auto;
+  /*border-radius: var(--radius);
+  border: 1px solid var(--border);*/
+}
+
 /* OBECNÉ SEKCE A KARTY */
 .section {
   padding: 56px 0;
@@ -284,6 +297,59 @@ h2 {
   margin-bottom: 4px;
 }
 
+/* =========================================================
+   SEKCE AKTUÁLNĚ
+   ========================================================= */
+
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 650px;
+}
+
+.news-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.news-date {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.news-item h3 {
+  margin-bottom: 12px;
+  font-size: 1.35rem;
+}
+
+.news-item p {
+  margin: 0 0 12px 0;
+}
+
+.news-item p:last-child {
+  margin-bottom: 0;
+}
+
+.news-media {
+  margin: 12px 0 14px 0;
+  max-width: 520px;
+}
+
+.news-media img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
 /* O MNĚ */
 .about-box {
   max-width: 760px;
@@ -331,6 +397,7 @@ h2 {
   margin: 0;
 }
 
+
 /* =========================================================
    ROZŠÍŘENÍ PRO TABLET A POČÍTAČ (Mobile-first)
    ========================================================= */
@@ -369,6 +436,22 @@ h2 {
     justify-content: space-between;
   }
 
+}
+
+.archive-link-wrap {
+  margin-top: 20px;
+}
+
+.section-compact {
+  padding-top: 24px;
+}
+
+.back-link {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+
    #uvod {
   scroll-margin-top: 135px;
 }
@@ -380,10 +463,15 @@ h2 {
    #dilna {
   scroll-margin-top: 100px;
 }
-
+   
    #o-mne {
   scroll-margin-top: 100px;
 }
 
+   #aktualne {
+  scroll-margin-top: 100px;
+}
 
+   #kontakt {
+  scroll-margin-top: 100px;
 }
