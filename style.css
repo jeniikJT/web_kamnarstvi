@@ -25,6 +25,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 85px;
 }
 
 body {
@@ -453,25 +454,25 @@ h2 {
 
 
    #uvod {
-  scroll-margin-top: 165px;
+  scroll-margin-top: 135px;
 }
 
    #sluzby {
-  scroll-margin-top: 130px;
+  scroll-margin-top: 100px;
 }
 
    #dilna {
-  scroll-margin-top: 130px;
+  scroll-margin-top: 100px;
 }
    
    #o-mne {
-  scroll-margin-top: 130px;
+  scroll-margin-top: 100px;
 }
 
    #aktualne {
-  scroll-margin-top: 130px;
+  scroll-margin-top: 100px;
 }
 
    #kontakt {
-  scroll-margin-top: 130px;
+  scroll-margin-top: 100px;
 }
