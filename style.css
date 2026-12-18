@@ -56,6 +56,15 @@ a {
 }
 
 /* HLAVIČKA A NAVIGACE */
+
+.site-header .brand-name,
+.site-header .main-nav a:not(.btn):not(.nav-cta) {
+  color: #1D3547;
+}
+.site-header .brand-sub {
+  color: #33536B;
+}
+
 .site-header {
   background-color: var(--bg-card);
   border-bottom: 1px solid var(--border);
@@ -71,7 +80,7 @@ a {
   max-width: 1020px;           	/* uprav podle toho, jak široký chceš mít rámeček na velkém okně */
   margin: 0 auto;     			/* odstup rámečku od horního, dolního a bočních okrajů modré hlavičky */
   padding: 12px 16px;           /* vnitřní prostor mezi rámečkem a logem/menu */
-  border: 1.5px solid /*var(--border)*/#26221E;
+  border: 1.5px solid /*var(--border)*//*#26221E*/#33536B;
   border-radius: /*var(--radius)*/20px;
   display: flex;
   flex-direction: column;
@@ -107,7 +116,7 @@ a {
 .brand-name {
   display: block;
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 1.8rem;
   font-weight: bold;
   line-height: 1.3;
 }
